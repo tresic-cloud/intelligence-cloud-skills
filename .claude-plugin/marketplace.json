@@ -1,0 +1,14 @@
+{
+  "name": "intelligence-cloud",
+  "description": "Intelligence Cloud skills",
+  "owner": {
+    "name": "Tresic"
+  },
+  "plugins": [
+    {
+      "name": "tresic",
+      "source": "./plugins/tresic",
+      "description": "Set up, change, check and quote Intelligence Cloud customers. For a partner's administrators"
+    }
+  ]
+}

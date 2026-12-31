@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# ic: Intelligence Cloud admin tool (launcher). Needs uv. Runs with the locked libraries only, and takes neither code nor
+# package settings from the folder it is started in.
+set -euo pipefail
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+if ! command -v uv >/dev/null 2>&1; then
+  cat >&2 <<'MSG'
+ic needs uv, a small free tool that fetches the Python version and libraries ic uses. Install it once, then restart Claude Code:
+  Mac or Linux:  curl -LsSf https://astral.sh/uv/install.sh | sh
+  Windows:       winget install --id=astral-sh.uv -e
+MSG
+  exit 1
+fi
+unset PYTHONPATH PYTHONHOME PYTHONSTARTUP
+exec uv run --quiet --no-config --no-project --frozen --script "$DIR/ic.py" "$@"

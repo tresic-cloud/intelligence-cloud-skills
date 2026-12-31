@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# ic: on the path while the plugin is enabled. Runs the tool in scripts/.
+exec "$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/scripts/ic" "$@"

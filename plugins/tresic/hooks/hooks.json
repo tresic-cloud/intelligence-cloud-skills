@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "{ if python3 -I -c '' >/dev/null 2>&1; then python3 -I \"${CLAUDE_PLUGIN_ROOT}/hooks/apply_guard.py\"; else uv run --quiet --no-config --no-project python -I \"${CLAUDE_PLUGIN_ROOT}/hooks/apply_guard.py\"; fi; } || printf '%s' '{\"hookSpecificOutput\": {\"hookEventName\": \"PreToolUse\", \"permissionDecision\": \"ask\", \"permissionDecisionReason\": \"The confirmation guard could not run (it needs python3 or uv). Check this command before you allow it.\"}}'"
+          }
+        ]
+      }
+    ]
+  }
+}

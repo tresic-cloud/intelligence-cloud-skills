@@ -409,14 +409,14 @@ wheels = [
 
 [[package]]
 name = "ic-extension"
-version = "0.6.1"
+version = "0.6.2"
 source = { virtual = "." }
 dependencies = [
     { name = "intelligence-cloud", extra = ["connector"] },
 ]
 
 [package.metadata]
-requires-dist = [{ name = "intelligence-cloud", extras = ["connector"], specifier = "==0.6.1" }]
+requires-dist = [{ name = "intelligence-cloud", extras = ["connector"], specifier = "==0.6.2" }]
 
 [[package]]
 name = "idna"
@@ -461,14 +461,14 @@ wheels = [
 
 [[package]]
 name = "intelligence-cloud"
-version = "0.6.1"
+version = "0.6.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b1/40/c793a314cb52911e66799bfff796136b6b26022e555c266037db8aee3509/intelligence_cloud-0.6.1.tar.gz", hash = "sha256:418ca27cf1994fa4a9c3effabbc3e6a6b046f2644bfc1d1f6e23262e305a2781", size = 387238, upload-time = "2026-12-31T20:10:15.089Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4c/23/fdf8371f7eef2264c4624d08576949c7ae3ca1ef4ff98a118ea3e760d89e/intelligence_cloud-0.6.2.tar.gz", hash = "sha256:6a341be6199a6e3ef6d807e867ba4f9e22c1811a8d8cfa835e6875af08a0a28e", size = 387802, upload-time = "2026-12-31T20:47:52.293Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f2/7e/d794fe94cfd630ea38cefb7616c3f60e959594efc0ab459fcae9b30f0b9c/intelligence_cloud-0.6.1-py3-none-any.whl", hash = "sha256:57f70c46a6f5862b5efc3b8a922218595b17806e499fab1a4f89de0ab616b854", size = 222539, upload-time = "2026-12-31T20:10:13.617Z" },
+    { url = "https://files.pythonhosted.org/packages/77/35/399bf6090faea25f36924152b0061295634f16db1d87048c20c5ebf7cc57/intelligence_cloud-0.6.2-py3-none-any.whl", hash = "sha256:57bd80680d8c757c0c145e5a84458d5a52c29a0fe9cb50abebcd1198b794a1ed", size = 222728, upload-time = "2026-12-31T20:47:50.795Z" },
 ]
 
 [package.optional-dependencies]

@@ -2,7 +2,7 @@
 
 ## 0.5.0
 
-- Type /tresic to start, or just say what you need
+- Type /ic-admin to start, or just say what you need
 - Connect with your own API key, pasted into a private window: ic connect
 - User, Manager and Team Licenses on sheets, plans and quotes
 - Managers can assign alerts to people with a User License

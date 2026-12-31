@@ -1,10 +1,10 @@
-# Tresic: Intelligence Cloud admin skill
+# Intelligence Cloud admin skill
 
 > Provided as is, without support. It works only with an Intelligence Cloud partner
 > administrator account, and it needs helper access: to request it, email support@tresic.cloud. Commands and files
 > may change between versions.
 
-A Claude Code plugin for a partner's sales engineers and support staff. Type `/tresic`, or just say what you need: set
+A Claude Code plugin for a partner's sales engineers and support staff. Type `/ic-admin`, or just say what you need: set
 up a customer from the standard config sheet, change locations, people, licenses and alerts, make a customer's
 getting-started guide, and recommend and price a configuration for a prospect.
 
@@ -17,11 +17,11 @@ everything else) and, on Windows, [Git for Windows](https://git-scm.com/download
 
 ```
 /plugin marketplace add tresic-cloud/intelligence-cloud-skills
-/plugin install tresic@intelligence-cloud
+/plugin install ic-admin@intelligence-cloud
 /reload-plugins
 ```
 
-Then type `/tresic`. The first time, a window tells you what keeping an API key on this computer means and asks you to
+Then type `/ic-admin`. The first time, a window tells you what keeping an API key on this computer means and asks you to
 accept it. Then two private windows open, one after the other:
 
 1. **Your API key.** The API Keys page opens in your browser. Sign in as yourself, create a key (Full access, 90 days),
@@ -69,7 +69,7 @@ still read and quote.
 
 | Path | What it is |
 |---|---|
-| `skills/tresic/` | `SKILL.md`: instructions only |
+| `skills/ic-admin/` | `SKILL.md`: instructions only |
 | `bin/ic`, `scripts/` | The `ic` command-line tool. Every API call goes through it |
 | `hooks/` | The confirmation guard for `ic apply --apply` and `ic revert --apply` |
 

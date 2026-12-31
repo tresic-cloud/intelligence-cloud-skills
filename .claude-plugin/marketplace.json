@@ -6,8 +6,8 @@
   },
   "plugins": [
     {
-      "name": "tresic",
-      "source": "./plugins/tresic",
+      "name": "ic-admin",
+      "source": "./plugins/ic-admin",
       "description": "Set up, change, check and quote Intelligence Cloud customers. For a partner's administrators"
     }
   ]

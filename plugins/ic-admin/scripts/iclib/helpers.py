@@ -15,7 +15,7 @@ KEY_ACCOUNT = "helpers-token"
 CHANNELS = ("v1", "beta")
 MIN_SET = "3.0.0"  # the oldest helper set this version can read
 MARKETPLACE = "intelligence-cloud"
-PLUGIN_ID = "tresic@" + MARKETPLACE
+PLUGIN_ID = "ic-admin@" + MARKETPLACE
 UPDATE_BY_HAND = (f"To update: type /plugin, open Marketplaces, choose {MARKETPLACE}, then Update marketplace. "
                   "Then type /reload-plugins.")
 PLUGIN_JSON = pathlib.Path(__file__).resolve().parents[2] / ".claude-plugin/plugin.json"

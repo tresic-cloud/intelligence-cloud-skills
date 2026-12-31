@@ -4,11 +4,11 @@
 
 | Skill | For | Runs in |
 |---|---|---|
-| [Admin skill](plugins/tresic/README.md) (`/tresic`) | A partner's administrators: set up, change, check and quote customers | Claude Code |
+| [Admin skill](plugins/ic-admin/README.md) (`/ic-admin`) | A partner's administrators: set up, change, check and quote customers | Claude Code |
 
 ```
 /plugin marketplace add tresic-cloud/intelligence-cloud-skills
-/plugin install tresic@intelligence-cloud
+/plugin install ic-admin@intelligence-cloud
 ```
 
 See `LICENSE`. Use of the Intelligence Cloud API is governed by the API and SDK Terms at

@@ -1,10 +1,10 @@
 ---
-name: tresic
-description: Set up and run Intelligence Cloud (Tresic) customers for a partner - onboard a company from the config sheet, change locations, people, licenses and alerts, build getting-started guides, connect with an API key, update this skill, and recommend and price a configuration for a prospect. Use when the user asks to set up, change, check or quote an Intelligence Cloud company, or types /tresic.
+name: ic-admin
+description: Set up and run Intelligence Cloud customers for a partner - onboard a company from the config sheet, change locations, people, licenses and alerts, build getting-started guides, connect with an API key, update this skill, and recommend and price a configuration for a prospect. Use when the user asks to set up, change, check or quote an Intelligence Cloud company, or types /ic-admin.
 argument-hint: "[what you want to do]"
 ---
 
-# Tresic: Intelligence Cloud admin
+# Intelligence Cloud admin
 
 The user asked: $ARGUMENTS
 

@@ -6,6 +6,11 @@
   },
   "plugins": [
     {
+      "name": "ic",
+      "source": "./plugins/ic",
+      "description": "Ask about your own business calls in Intelligence Cloud. Read-only"
+    },
+    {
       "name": "ic-admin",
       "source": "./plugins/ic-admin",
       "description": "Set up, change, check and quote Intelligence Cloud customers. For a partner's administrators"

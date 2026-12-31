@@ -1,0 +1,5 @@
+[project]
+name = "ic-extension"
+version = "0.6.1"
+requires-python = ">=3.10"
+dependencies = ["intelligence-cloud[connector]==0.6.1"]

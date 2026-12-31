@@ -1,0 +1,9 @@
+{
+  "command": "ic",
+  "name": "Intelligence Cloud",
+  "product": "Intelligence Cloud",
+  "app_url": "https://app.intelligence.cloud",
+  "support": "your provider",
+  "updates_url": "https://docs.intelligence.cloud/use-ai/ic/releases.json",
+  "plugin": "ic@intelligence-cloud"
+}
